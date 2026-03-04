@@ -1,0 +1,347 @@
+body {
+    font-family: cursive, 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.main-bg {
+    background-color:skyblue;
+}
+
+.main-color {
+    color: rgb(20, 20, 20) !important;
+    background-color: rgb(228, 12, 12) !important;
+}
+
+/* banner */
+
+.banner {
+    height: 85vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.521), rgba(0, 0, 0, 0)), url('pizza.gif');
+    background-size: cover;
+    background-position: center;
+}
+
+/* promo */
+.hovered-card {
+    transition: .3s;
+}
+
+.hovered-card:hover {
+    transform: scale(1.1);
+}
+
+.card-promo {
+    transition: .3s;
+    margin-bottom: 20px;
+}
+
+.card-promo:hover {
+    transform: scale(1.1);
+}
+
+/* pelayanan */
+
+.pelayanan {
+    background-color: #cc0202;
+}
+
+.pelayanan-content {
+    transition: .3s;
+}
+
+.pelayanan-content:hover {
+    transform: scale(1.1);
+}
+
+.pelayanan .icon-circle {
+    width: 90px;
+    height: 90px;
+    border: solid 2px;
+}
+
+/* menu favorit */
+
+.menu-favorit {
+    background-color: rgba(243, 243, 243);
+}
+
+.menu-favorit-content {
+    transition: .3s;
+}
+
+.menu-favorit-content:hover {
+    transform: scale(1.1);
+}
+
+/* testimony */
+
+.testimony {
+    background-color: rgb(212, 0, 0) !important;
+}
+
+.testimony-card {
+    background: rgba(255, 255, 255, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 16px;
+    padding: 28px;
+    transition: .3s;
+    height: 100%;
+}
+
+.testimony-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.13);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.testimony-card .quote-icon {
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.3);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.testimony-card h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.testimony-card .author {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 12px;
+}
+
+.testimony-card p {
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.testimony-card .stars {
+    color: #FFC107;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+/* subscribe */
+
+.subscribe-content {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* produk banner */
+.produk-banner {
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../image/banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* Footer Utama - Warna Orange Makanan */
+.footer-makanan {
+    background: linear-gradient(rgba(255, 6, 6, 0.37), rgba(0,0,0,0.85)), 
+                url('foter.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 70px 0 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Pengaturan 4 Kolom */
+.footer-col {
+    width: 25%;
+    padding: 0 15px;
+    margin-bottom: 30px;
+}
+
+/* Responsif HP */
+@media(max-width: 768px) {
+    .footer-col {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+/* --- Kolom 1: Logo --- */
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ff6b35; /* Orange Utama */
+    margin-bottom: 20px;
+}
+
+.logo i {
+    margin-right: 10px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    color: #cccccc;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Ikon Sosial Media */
+.sosial-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.sosial-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 107, 53, 0.2);
+    color: #ff6b35;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.sosial-icons a:hover {
+    background-color: #ff6b35;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* --- Kolom 2 & 3: Menu Links --- */
+.footer-col h4 {
+    font-size: 18px;
+    color: #ffffff;
+    text-transform: capitalize;
+    margin-bottom: 35px;
+    font-weight: 600;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* Garis Orange di Bawah Judul */
+.footer-col h4::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ff6b35;
+    height: 2px;
+    width: 30px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    font-size: 14px;
+    color: #cccccc;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.footer-col ul li a i {
+    font-size: 12px;
+    margin-right: 8px;
+    color: #ff6b35;
+}
+
+.footer-col ul li a:hover {
+    color: #ff6b35;
+    padding-left: 8px;
+}
+
+/* --- Kolom 4: Gmail --- */
+.gmail-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(45deg, #dd5144, #ea5c2b);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(221, 81, 68, 0.4);
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.gmail-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(221, 81, 68, 0.6);
+}
+
+.gmail-btn i {
+    margin-right: 8px;
+}
+
+.gmail-links {
+    text-align: center;
+}
+
+.gmail-links a {
+    color: #cccccc;
+    font-size: 14px;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.gmail-links a:hover {
+    color: #ff6b35;
+}
+
+/* --- Footer Bottom --- */
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 30px;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #bbbbbb;
+    margin-bottom: 5px;
+}
+
+.footer-bottom .design-by {
+    font-size: 12px;
+    opacity: 0.7;
+}
